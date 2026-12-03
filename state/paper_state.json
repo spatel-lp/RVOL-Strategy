@@ -66,6 +66,11 @@
    "date": "2026-11-20",
    "equity": 100000.0,
    "cash": 100000.0
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 100000.0,
+   "cash": 100000.0
   }
  ],
  "scan": {
@@ -182,16 +187,16 @@
   "mr": []
  },
  "intraday": {
-  "asof": "2026-11-13T15:47",
+  "asof": "2026-12-03T11:21",
   "checked": []
  },
  "day": {
-  "date": "2026-11-20",
+  "date": "2026-12-03",
   "new_trades": 0
  },
  "last_run": {
   "scan": "2026-11-20",
-  "intraday": "2026-11-13T15:47"
+  "intraday": "2026-12-03T11:21"
  },
  "events": [
   {
@@ -298,9 +303,16 @@
    "t": "2026-11-20T21:50-05:00",
    "kind": "DIGEST",
    "msg": "2026-11-20 close: equity $100,000 (+0.00%), 0 open. Regime risk-off (x0). Focus: none."
+  },
+  {
+   "t": "2026-12-03T11:21-05:00",
+   "kind": "WARN",
+   "msg": "Alpaca mirror: reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
   }
  ],
- "alerts": [],
+ "alerts": [
+  "Focus list is stale (scan date 2026-11-20); no new entries until the next scan."
+ ],
  "signals": [
   {
    "id": "2026-10-23:CTSH:reject",
@@ -1249,6 +1261,10 @@
    {
     "t": "2026-11-21T02:50:53",
     "msg": "reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
+   },
+   {
+    "t": "2026-12-03T16:21:29",
+    "msg": "reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
    }
   ],
   "mode": "dry-run",
@@ -1267,7 +1283,7 @@
    "mode": "dry-run",
    "note": "dry run: orders are logged, not sent, so positions are not compared"
   },
-  "asof": "2026-11-21T02:50:53",
+  "asof": "2026-12-03T16:21:29",
   "seq": 0
  },
  "returns": {
@@ -1301,5 +1317,5 @@
   "avg_mae_r": null,
   "capture_ratio": null
  },
- "updated": "2026-11-21T02:50:54Z"
+ "updated": "2026-12-03T16:21:29Z"
 }
