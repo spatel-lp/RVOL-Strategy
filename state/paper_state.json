@@ -94,190 +94,212 @@
   }
  ],
  "scan": {
-  "date": "2026-12-21",
-  "asof": "2026-12-21T21:25-05:00",
+  "date": "2026-12-22",
+  "asof": "2026-12-22T19:46-05:00",
   "n_universe": 162,
   "market": [
    {
     "symbol": "SPY",
-    "close": 731.48,
+    "close": 728.7,
     "above_20": true,
     "above_50": false,
-    "ext": -0.5
+    "ext": -0.7
    },
    {
     "symbol": "QQQ",
-    "close": 677.99,
+    "close": 669.19,
     "above_20": true,
-    "above_50": true,
-    "ext": 0.1
+    "above_50": false,
+    "ext": -0.3
    }
   ],
   "stalk": [
    {
-    "symbol": "ZS",
-    "score": 0.658,
-    "close": 286.19,
-    "ADR%": 6.1,
-    "RVOL": 0.47,
-    "VCP": 0.77,
-    "ATR_ext": 3.6,
-    "MR": 0.4,
-    "VARS": 92.0,
-    "daily_ok": false,
-    "trend_ok": true,
-    "LEV": "",
-    "mcap_B": 43.0,
-    "sector": "Technology",
-    "industry": "Software - Infrastructure",
-    "LIN": 0.3,
-    "chop": "choppy trend (R2 0.30 < 0.60)",
-    "ATR": 16.5081,
-    "AvgVol50": 3037624.0,
-    "flag": ""
-   },
-   {
     "symbol": "RKT",
-    "score": 0.643,
-    "close": 15.79,
-    "ADR%": 4.2,
-    "RVOL": 0.91,
-    "VCP": 0.69,
-    "ATR_ext": 3.7,
+    "score": 0.641,
+    "close": 15.68,
+    "ADR%": 4.0,
+    "RVOL": 0.7,
+    "VCP": 0.71,
+    "ATR_ext": 3.4,
     "MR": 0.2,
-    "VARS": 91.4,
+    "VARS": 93.8,
     "daily_ok": false,
     "trend_ok": true,
     "LEV": "",
     "mcap_B": 44.0,
     "sector": "Financial Services",
     "industry": "Mortgage Finance",
-    "LIN": 0.58,
-    "chop": "choppy trend (R2 0.58 < 0.60)",
-    "ATR": 0.6511,
-    "AvgVol50": 44605696.0,
+    "LIN": 0.56,
+    "chop": "choppy trend (R2 0.56 < 0.60)",
+    "ATR": 0.6231,
+    "AvgVol50": 44434956.0,
     "flag": ""
    },
    {
-    "symbol": "SN",
-    "score": 0.629,
-    "close": 253.36,
-    "ADR%": 3.6,
-    "RVOL": 0.69,
-    "VCP": 0.62,
-    "ATR_ext": 4.0,
+    "symbol": "NET",
+    "score": 0.64,
+    "close": 388.59,
+    "ADR%": 6.3,
+    "RVOL": 0.59,
+    "VCP": 0.7,
+    "ATR_ext": 3.6,
     "MR": 0.4,
-    "VARS": 100.0,
+    "VARS": 79.6,
     "daily_ok": false,
     "trend_ok": true,
     "LEV": "",
-    "mcap_B": 34.2,
-    "sector": "Consumer Cyclical",
-    "industry": "Furnishings, Fixtures & Appliances",
-    "LIN": 0.77,
-    "chop": "",
-    "ATR": 8.5439,
-    "AvgVol50": 1959836.0,
-    "flag": ""
-   },
-   {
-    "symbol": "U",
-    "score": 0.584,
-    "close": 54.13,
-    "ADR%": 5.9,
-    "RVOL": 1.6,
-    "VCP": 0.4,
-    "ATR_ext": 2.6,
-    "MR": 0.4,
-    "VARS": 88.9,
-    "daily_ok": false,
-    "trend_ok": true,
-    "LEV": "",
-    "mcap_B": 20.6,
+    "mcap_B": 124.9,
     "sector": "Technology",
-    "industry": "Software - Application",
-    "LIN": 0.43,
-    "chop": "choppy trend (R2 0.43 < 0.60)",
-    "ATR": 3.1217,
-    "AvgVol50": 11166296.0,
+    "industry": "Software - Infrastructure",
+    "LIN": 0.52,
+    "chop": "choppy trend (R2 0.52 < 0.60)",
+    "ATR": 24.5428,
+    "AvgVol50": 4932304.0,
+    "flag": ""
+   },
+   {
+    "symbol": "ZS",
+    "score": 0.635,
+    "close": 282.74,
+    "ADR%": 5.6,
+    "RVOL": 0.4,
+    "VCP": 0.76,
+    "ATR_ext": 3.4,
+    "MR": 0.4,
+    "VARS": 90.1,
+    "daily_ok": false,
+    "trend_ok": true,
+    "LEV": "",
+    "mcap_B": 43.0,
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "LIN": 0.38,
+    "chop": "choppy trend (R2 0.38 < 0.60)",
+    "ATR": 15.8418,
+    "AvgVol50": 3008221.0,
     "flag": ""
    },
    {
     "symbol": "SHOP",
-    "score": 0.578,
-    "close": 173.65,
+    "score": 0.603,
+    "close": 176.01,
     "ADR%": 5.2,
-    "RVOL": 1.89,
-    "VCP": 0.57,
-    "ATR_ext": 2.3,
+    "RVOL": 1.99,
+    "VCP": 0.56,
+    "ATR_ext": 2.7,
     "MR": 0.2,
-    "VARS": 86.4,
+    "VARS": 89.5,
     "daily_ok": false,
     "trend_ok": true,
     "LEV": "",
     "mcap_B": 216.5,
     "sector": "Technology",
     "industry": "Software - Application",
-    "LIN": 0.0,
-    "chop": "choppy trend (R2 0.00 < 0.60)",
-    "ATR": 9.0238,
-    "AvgVol50": 11796912.0,
+    "LIN": 0.04,
+    "chop": "choppy trend (R2 0.04 < 0.60)",
+    "ATR": 8.8321,
+    "AvgVol50": 12027881.0,
     "flag": ""
    },
    {
     "symbol": "IBM",
-    "score": 0.573,
-    "close": 281.44,
-    "ADR%": 3.5,
+    "score": 0.568,
+    "close": 280.76,
+    "ADR%": 3.4,
     "RVOL": 0.89,
-    "VCP": 0.61,
-    "ATR_ext": 3.6,
-    "MR": 0.2,
-    "VARS": 96.9,
+    "VCP": 0.62,
+    "ATR_ext": 3.5,
+    "MR": 0.4,
+    "VARS": 95.7,
     "daily_ok": false,
     "trend_ok": true,
     "LEV": "",
     "mcap_B": 253.1,
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "LIN": 0.33,
-    "chop": "choppy trend (R2 0.33 < 0.60)",
-    "ATR": 9.5989,
-    "AvgVol50": 5850028.0,
+    "LIN": 0.38,
+    "chop": "choppy trend (R2 0.38 < 0.60)",
+    "ATR": 9.2901,
+    "AvgVol50": 5899491.0,
+    "flag": ""
+   },
+   {
+    "symbol": "AVGO",
+    "score": 0.562,
+    "close": 388.94,
+    "ADR%": 4.2,
+    "RVOL": 0.79,
+    "VCP": 0.58,
+    "ATR_ext": 3.3,
+    "MR": 0.2,
+    "VARS": 83.3,
+    "daily_ok": false,
+    "trend_ok": true,
+    "LEV": "",
+    "mcap_B": 1721.8,
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "LIN": 0.15,
+    "chop": "choppy trend (R2 0.15 < 0.60)",
+    "ATR": 18.6537,
+    "AvgVol50": 31085829.0,
     "flag": ""
    },
    {
     "symbol": "MDLN",
-    "score": 0.501,
-    "close": 41.15,
-    "ADR%": 3.7,
-    "RVOL": 0.77,
-    "VCP": 0.51,
-    "ATR_ext": 2.2,
-    "MR": 0.2,
-    "VARS": 90.1,
+    "score": 0.518,
+    "close": 41.34,
+    "ADR%": 3.6,
+    "RVOL": 0.44,
+    "VCP": 0.57,
+    "ATR_ext": 2.3,
+    "MR": 0.05,
+    "VARS": 90.7,
     "daily_ok": false,
     "trend_ok": true,
     "LEV": "",
     "mcap_B": 54.5,
     "sector": "Healthcare",
     "industry": "Medical Instruments & Supplies",
-    "LIN": 0.48,
-    "chop": "choppy trend (R2 0.48 < 0.60)",
-    "ATR": 1.5362,
-    "AvgVol50": 11936820.0,
+    "LIN": 0.46,
+    "chop": "choppy trend (R2 0.46 < 0.60)",
+    "ATR": 1.49,
+    "AvgVol50": 11961686.0,
+    "flag": ""
+   },
+   {
+    "symbol": "U",
+    "score": 0.516,
+    "close": 51.5,
+    "ADR%": 5.8,
+    "RVOL": 1.07,
+    "VCP": 0.41,
+    "ATR_ext": 1.6,
+    "MR": 0.4,
+    "VARS": 86.4,
+    "daily_ok": false,
+    "trend_ok": true,
+    "LEV": "",
+    "mcap_B": 20.6,
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "LIN": 0.39,
+    "chop": "choppy trend (R2 0.39 < 0.60)",
+    "ATR": 3.1012,
+    "AvgVol50": 11285616.0,
     "flag": ""
    },
    {
     "symbol": "CPRT",
-    "score": 0.5,
-    "close": 33.43,
+    "score": 0.492,
+    "close": 33.58,
     "ADR%": 3.5,
-    "RVOL": 1.4,
-    "VCP": 0.62,
-    "ATR_ext": 2.8,
+    "RVOL": 1.29,
+    "VCP": 0.59,
+    "ATR_ext": 2.9,
     "MR": 0.2,
-    "VARS": 90.7,
+    "VARS": 91.4,
     "daily_ok": false,
     "trend_ok": true,
     "LEV": "",
@@ -286,19 +308,19 @@
     "industry": "Specialty Business Services",
     "LIN": 0.05,
     "chop": "choppy trend (R2 0.05 < 0.60)",
-    "ATR": 1.1025,
-    "AvgVol50": 12861994.0,
+    "ATR": 1.0802,
+    "AvgVol50": 13072946.0,
     "flag": ""
    },
    {
     "symbol": "NXPI",
-    "score": 0.497,
-    "close": 272.35,
+    "score": 0.477,
+    "close": 265.04,
     "ADR%": 4.5,
-    "RVOL": 0.58,
-    "VCP": 0.62,
-    "ATR_ext": 1.8,
-    "MR": 0.4,
+    "RVOL": 0.73,
+    "VCP": 0.63,
+    "ATR_ext": 1.0,
+    "MR": 0.25,
     "VARS": 84.6,
     "daily_ok": false,
     "trend_ok": true,
@@ -308,30 +330,52 @@
     "industry": "Semiconductors",
     "LIN": 0.02,
     "chop": "choppy trend (R2 0.02 < 0.60)",
-    "ATR": 12.9555,
-    "AvgVol50": 5233074.0,
+    "ATR": 13.078,
+    "AvgVol50": 5272537.0,
     "flag": ""
    },
    {
-    "symbol": "HUM",
-    "score": 0.455,
-    "close": 439.91,
-    "ADR%": 3.9,
-    "RVOL": 0.51,
-    "VCP": 0.57,
-    "ATR_ext": 1.2,
-    "MR": 0.4,
-    "VARS": 88.3,
+    "symbol": "MPWR",
+    "score": 0.467,
+    "close": 1418.26,
+    "ADR%": 5.6,
+    "RVOL": 0.89,
+    "VCP": 0.56,
+    "ATR_ext": 1.3,
+    "MR": 0.25,
+    "VARS": 74.7,
     "daily_ok": false,
     "trend_ok": true,
     "LEV": "",
-    "mcap_B": 51.2,
-    "sector": "Healthcare",
-    "industry": "Healthcare Plans",
-    "LIN": 0.01,
-    "chop": "choppy trend (R2 0.01 < 0.60)",
-    "ATR": 17.4503,
-    "AvgVol50": 1582542.0,
+    "mcap_B": 67.4,
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "LIN": 0.28,
+    "chop": "choppy trend (R2 0.28 < 0.60)",
+    "ATR": 95.1793,
+    "AvgVol50": 993536.0,
+    "flag": ""
+   },
+   {
+    "symbol": "URI",
+    "score": 0.415,
+    "close": 1104.27,
+    "ADR%": 3.8,
+    "RVOL": 0.5,
+    "VCP": 0.55,
+    "ATR_ext": 0.3,
+    "MR": 0.4,
+    "VARS": 82.1,
+    "daily_ok": false,
+    "trend_ok": true,
+    "LEV": "",
+    "mcap_B": 64.1,
+    "sector": "Industrials",
+    "industry": "Rental & Leasing Services",
+    "LIN": 0.0,
+    "chop": "choppy trend (R2 0.00 < 0.60)",
+    "ATR": 43.0444,
+    "AvgVol50": 573863.0,
     "flag": ""
    }
   ],
@@ -347,7 +391,7 @@
   "new_trades": 0
  },
  "last_run": {
-  "scan": "2026-12-21",
+  "scan": "2026-12-22",
   "intraday": "2026-12-22T15:16"
  },
  "events": [
@@ -525,6 +569,21 @@
    "t": "2026-12-22T15:16-05:00",
    "kind": "WARN",
    "msg": "Alpaca mirror: reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
+  },
+  {
+   "t": "2026-12-22T19:46-05:00",
+   "kind": "WARN",
+   "msg": "Alpaca mirror: reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
+  },
+  {
+   "t": "2026-12-22T19:46-05:00",
+   "kind": "SCAN",
+   "msg": "2026-12-22: 12 stalk, 0 focus (none), equity $100,000"
+  },
+  {
+   "t": "2026-12-22T19:46-05:00",
+   "kind": "DIGEST",
+   "msg": "2026-12-22 close: equity $100,000 (+0.00%), 0 open. Regime risk-on (x1). Focus: none."
   }
  ],
  "alerts": [],
@@ -1376,7 +1435,7 @@
    "atr": 3.3548,
    "fwd": {
     "1": 0.0296,
-    "3": null,
+    "3": 0.04718,
     "5": null,
     "10": null
    },
@@ -1395,11 +1454,11 @@
    "atr": 8.8414,
    "fwd": {
     "1": -0.00552,
-    "3": null,
+    "3": 0.05629,
     "5": null,
     "10": null
    },
-   "mfe_atr": 0.87,
+   "mfe_atr": 1.215,
    "mae_atr": -0.637,
    "done": false
   },
@@ -1414,7 +1473,7 @@
    "atr": 0.6648,
    "fwd": {
     "1": 0.02633,
-    "3": null,
+    "3": 0.03226,
     "5": null,
     "10": null
    },
@@ -1433,12 +1492,12 @@
    "atr": 9.1425,
    "fwd": {
     "1": 0.01844,
-    "3": null,
+    "3": -0.05104,
     "5": null,
     "10": null
    },
    "mfe_atr": 0.846,
-   "mae_atr": 0.043,
+   "mae_atr": -2.083,
    "done": false
   },
   {
@@ -1452,7 +1511,7 @@
    "atr": 16.3502,
    "fwd": {
     "1": 0.05779,
-    "3": null,
+    "3": 0.05143,
     "5": null,
     "10": null
    },
@@ -1471,12 +1530,12 @@
    "atr": 1.5032,
    "fwd": {
     "1": -0.00334,
-    "3": null,
+    "3": -0.01431,
     "5": null,
     "10": null
    },
    "mfe_atr": 0.878,
-   "mae_atr": -0.692,
+   "mae_atr": -0.878,
    "done": false
   },
   {
@@ -1490,12 +1549,12 @@
    "atr": 13.6679,
    "fwd": {
     "1": 0.00304,
-    "3": null,
+    "3": -0.0283,
     "5": null,
     "10": null
    },
    "mfe_atr": 0.231,
-   "mae_atr": -0.579,
+   "mae_atr": -1.103,
    "done": false
   },
   {
@@ -1509,11 +1568,11 @@
    "atr": 5.2805,
    "fwd": {
     "1": 0.06004,
-    "3": null,
+    "3": 0.05479,
     "5": null,
     "10": null
    },
-   "mfe_atr": 1.587,
+   "mfe_atr": 1.707,
    "mae_atr": 0.081,
    "done": false
   },
@@ -1528,7 +1587,7 @@
    "atr": 9.4504,
    "fwd": {
     "1": 0.02127,
-    "3": null,
+    "3": 0.0367,
     "5": null,
     "10": null
    },
@@ -1547,12 +1606,12 @@
    "atr": 5.6019,
    "fwd": {
     "1": 0.02468,
-    "3": null,
+    "3": -0.00325,
     "5": null,
     "10": null
    },
    "mfe_atr": 0.81,
-   "mae_atr": -0.368,
+   "mae_atr": -0.468,
    "done": false
   },
   {
@@ -1566,11 +1625,11 @@
    "atr": 1.0961,
    "fwd": {
     "1": -0.00798,
-    "3": null,
+    "3": 0.03101,
     "5": null,
     "10": null
    },
-   "mfe_atr": 0.976,
+   "mfe_atr": 1.492,
    "mae_atr": -0.374,
    "done": false
   },
@@ -1585,11 +1644,11 @@
    "atr": 25.416,
    "fwd": {
     "1": 0.09249,
-    "3": null,
+    "3": 0.10558,
     "5": null,
     "10": null
    },
-   "mfe_atr": 2.055,
+   "mfe_atr": 2.108,
    "mae_atr": -0.115,
    "done": false
   },
@@ -1604,12 +1663,12 @@
    "atr": 18.4936,
    "fwd": {
     "1": 0.00615,
-    "3": null,
+    "3": -0.01447,
     "5": null,
     "10": null
    },
-   "mfe_atr": 0.643,
-   "mae_atr": -0.219,
+   "mfe_atr": 0.752,
+   "mae_atr": -0.394,
    "done": false
   },
   {
@@ -1623,7 +1682,7 @@
    "atr": 24.2997,
    "fwd": {
     "1": 0.04605,
-    "3": null,
+    "3": 0.05771,
     "5": null,
     "10": null
    },
@@ -1642,7 +1701,7 @@
    "atr": 1.7175,
    "fwd": {
     "1": 0.06082,
-    "3": null,
+    "3": 0.06114,
     "5": null,
     "10": null
    },
@@ -1661,7 +1720,7 @@
    "atr": 4.8373,
    "fwd": {
     "1": 0.04592,
-    "3": null,
+    "3": 0.04312,
     "5": null,
     "10": null
    },
@@ -1680,12 +1739,12 @@
    "atr": 6.8198,
    "fwd": {
     "1": 0.01408,
-    "3": null,
+    "3": 0.00426,
     "5": null,
     "10": null
    },
    "mfe_atr": 0.782,
-   "mae_atr": 0.004,
+   "mae_atr": -0.208,
    "done": false
   },
   {
@@ -1699,11 +1758,11 @@
    "atr": 10.4353,
    "fwd": {
     "1": 0.00749,
-    "3": null,
+    "3": 0.00563,
     "5": null,
     "10": null
    },
-   "mfe_atr": 0.556,
+   "mfe_atr": 0.637,
    "mae_atr": -0.083,
    "done": false
   },
@@ -1723,7 +1782,7 @@
     "10": null
    },
    "mfe_atr": 0.656,
-   "mae_atr": -0.596,
+   "mae_atr": -0.782,
    "done": false
   },
   {
@@ -1742,7 +1801,7 @@
     "10": null
    },
    "mfe_atr": 0.8,
-   "mae_atr": 0.333,
+   "mae_atr": 0.25,
    "done": false
   },
   {
@@ -1798,7 +1857,7 @@
     "5": null,
     "10": null
    },
-   "mfe_atr": 0.962,
+   "mfe_atr": 1.303,
    "mae_atr": -0.16,
    "done": false
   },
@@ -1818,7 +1877,7 @@
     "10": null
    },
    "mfe_atr": -0.063,
-   "mae_atr": -0.658,
+   "mae_atr": -1.199,
    "done": false
   },
   {
@@ -1837,7 +1896,7 @@
     "10": null
    },
    "mfe_atr": 0.118,
-   "mae_atr": -1.032,
+   "mae_atr": -1.133,
    "done": false
   },
   {
@@ -1855,7 +1914,7 @@
     "5": null,
     "10": null
    },
-   "mfe_atr": 1.226,
+   "mfe_atr": 1.747,
    "mae_atr": -0.009,
    "done": false
   },
@@ -1875,7 +1934,7 @@
     "10": null
    },
    "mfe_atr": 0.107,
-   "mae_atr": -0.645,
+   "mae_atr": -1.401,
    "done": false
   },
   {
@@ -1894,7 +1953,7 @@
     "10": null
    },
    "mfe_atr": 0.259,
-   "mae_atr": -0.093,
+   "mae_atr": -0.215,
    "done": false
   },
   {
@@ -1912,8 +1971,8 @@
     "5": null,
     "10": null
    },
-   "mfe_atr": 0.519,
-   "mae_atr": -0.2,
+   "mfe_atr": 0.632,
+   "mae_atr": -0.558,
    "done": false
   },
   {
@@ -1951,7 +2010,7 @@
     "10": null
    },
    "mfe_atr": 0.446,
-   "mae_atr": -0.16,
+   "mae_atr": -0.574,
    "done": false
   },
   {
@@ -1969,7 +2028,7 @@
     "5": null,
     "10": null
    },
-   "mfe_atr": 0.274,
+   "mfe_atr": 0.435,
    "mae_atr": -0.237,
    "done": false
   },
@@ -1988,7 +2047,7 @@
     "5": null,
     "10": null
    },
-   "mfe_atr": 0.301,
+   "mfe_atr": 0.418,
    "mae_atr": -0.504,
    "done": false
   },
@@ -2008,7 +2067,7 @@
     "10": null
    },
    "mfe_atr": 0.754,
-   "mae_atr": 0.045,
+   "mae_atr": 0.015,
    "done": false
   },
   {
@@ -2027,7 +2086,7 @@
     "10": null
    },
    "mfe_atr": 0.353,
-   "mae_atr": -0.046,
+   "mae_atr": -2.646,
    "done": false
   },
   {
@@ -2040,13 +2099,13 @@
    "price": 286.19,
    "atr": 16.5081,
    "fwd": {
-    "1": null,
+    "1": -0.01205,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.035,
+   "mae_atr": -0.4,
    "done": false
   },
   {
@@ -2059,13 +2118,13 @@
    "price": 15.79,
    "atr": 0.6511,
    "fwd": {
-    "1": null,
+    "1": -0.00697,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.108,
+   "mae_atr": -0.292,
    "done": false
   },
   {
@@ -2078,13 +2137,13 @@
    "price": 253.36,
    "atr": 8.5439,
    "fwd": {
-    "1": null,
+    "1": -0.06947,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.139,
+   "mae_atr": -2.804,
    "done": false
   },
   {
@@ -2097,13 +2156,13 @@
    "price": 54.13,
    "atr": 3.1217,
    "fwd": {
-    "1": null,
+    "1": -0.04859,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": -0.132,
+   "mae_atr": -0.908,
    "done": false
   },
   {
@@ -2116,13 +2175,13 @@
    "price": 173.65,
    "atr": 9.0238,
    "fwd": {
-    "1": null,
+    "1": 0.01359,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.412,
+   "mae_atr": -0.29,
    "done": false
   },
   {
@@ -2135,13 +2194,13 @@
    "price": 281.44,
    "atr": 9.5989,
    "fwd": {
-    "1": null,
+    "1": -0.00242,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.296,
+   "mae_atr": -0.253,
    "done": false
   },
   {
@@ -2154,13 +2213,13 @@
    "price": 41.15,
    "atr": 1.5362,
    "fwd": {
-    "1": null,
+    "1": 0.00462,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.234,
+   "mae_atr": -0.345,
    "done": false
   },
   {
@@ -2173,13 +2232,13 @@
    "price": 33.43,
    "atr": 1.1025,
    "fwd": {
-    "1": null,
+    "1": 0.00449,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.703,
+   "mae_atr": -0.014,
    "done": false
   },
   {
@@ -2192,13 +2251,13 @@
    "price": 272.35,
    "atr": 12.9555,
    "fwd": {
-    "1": null,
+    "1": -0.02684,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": -0.52,
+   "mae_atr": -1.132,
    "done": false
   },
   {
@@ -2211,13 +2270,13 @@
    "price": 439.91,
    "atr": 17.4503,
    "fwd": {
-    "1": null,
+    "1": -0.03867,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.178,
+   "mae_atr": -1.037,
    "done": false
   },
   {
@@ -2230,13 +2289,13 @@
    "price": 1107.24,
    "atr": 45.0648,
    "fwd": {
-    "1": null,
+    "1": -0.00268,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.069,
+   "mae_atr": -0.304,
    "done": false
   },
   {
@@ -2249,13 +2308,13 @@
    "price": 81.05,
    "atr": 3.2662,
    "fwd": {
-    "1": null,
+    "1": -0.00037,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.08,
+   "mae_atr": -0.312,
    "done": false
   },
   {
@@ -2268,13 +2327,13 @@
    "price": 171.53,
    "atr": 6.4331,
    "fwd": {
-    "1": null,
+    "1": -0.01061,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.283,
+   "mae_atr": -0.616,
    "done": false
   },
   {
@@ -2287,13 +2346,13 @@
    "price": 493.26,
    "atr": 25.038,
    "fwd": {
-    "1": null,
+    "1": -0.00077,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.127,
+   "mae_atr": -0.386,
    "done": false
   },
   {
@@ -2306,13 +2365,13 @@
    "price": 174.92,
    "atr": 8.7635,
    "fwd": {
-    "1": null,
+    "1": 0.0044,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.403,
+   "mae_atr": -0.395,
    "done": false
   },
   {
@@ -2325,13 +2384,13 @@
    "price": 399.79,
    "atr": 18.4633,
    "fwd": {
-    "1": null,
+    "1": -0.02714,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": -0.55,
+   "mae_atr": -1.144,
    "done": false
   },
   {
@@ -2344,13 +2403,13 @@
    "price": 297.38,
    "atr": 9.8252,
    "fwd": {
-    "1": null,
+    "1": 0.00272,
     "3": null,
     "5": null,
     "10": null
    },
-   "mfe_atr": null,
-   "mae_atr": null,
+   "mfe_atr": 0.589,
+   "mae_atr": -0.018,
    "done": false
   },
   {
@@ -2363,6 +2422,367 @@
    "price": 119.34,
    "atr": 5.3401,
    "fwd": {
+    "1": -0.00637,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": 0.392,
+   "mae_atr": -0.348,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:RKT:reject",
+   "date": "2026-12-22",
+   "symbol": "RKT",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 15.68,
+   "atr": 0.6231,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:NET:reject",
+   "date": "2026-12-22",
+   "symbol": "NET",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 388.59,
+   "atr": 24.5428,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:ZS:reject",
+   "date": "2026-12-22",
+   "symbol": "ZS",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 282.74,
+   "atr": 15.8418,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:SHOP:reject",
+   "date": "2026-12-22",
+   "symbol": "SHOP",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 176.01,
+   "atr": 8.8321,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:IBM:reject",
+   "date": "2026-12-22",
+   "symbol": "IBM",
+   "kind": "reject",
+   "reason": "ADR below minimum",
+   "detail": "",
+   "price": 280.76,
+   "atr": 9.2901,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:AVGO:reject",
+   "date": "2026-12-22",
+   "symbol": "AVGO",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 388.94,
+   "atr": 18.6537,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:MDLN:reject",
+   "date": "2026-12-22",
+   "symbol": "MDLN",
+   "kind": "reject",
+   "reason": "ADR below minimum",
+   "detail": "",
+   "price": 41.34,
+   "atr": 1.49,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:U:reject",
+   "date": "2026-12-22",
+   "symbol": "U",
+   "kind": "reject",
+   "reason": "VCP too loose",
+   "detail": "",
+   "price": 51.5,
+   "atr": 3.1012,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:CPRT:reject",
+   "date": "2026-12-22",
+   "symbol": "CPRT",
+   "kind": "reject",
+   "reason": "ADR below minimum",
+   "detail": "",
+   "price": 33.58,
+   "atr": 1.0802,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:NXPI:reject",
+   "date": "2026-12-22",
+   "symbol": "NXPI",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 265.04,
+   "atr": 13.078,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:MPWR:reject",
+   "date": "2026-12-22",
+   "symbol": "MPWR",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 1418.26,
+   "atr": 95.1793,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:URI:reject",
+   "date": "2026-12-22",
+   "symbol": "URI",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 1104.27,
+   "atr": 43.0444,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:HUM:reject",
+   "date": "2026-12-22",
+   "symbol": "HUM",
+   "kind": "reject",
+   "reason": "not above 10/20-MA",
+   "detail": "",
+   "price": 422.9,
+   "atr": 17.7174,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:CVNA:reject",
+   "date": "2026-12-22",
+   "symbol": "CVNA",
+   "kind": "reject",
+   "reason": "extended beyond 4x ATR%",
+   "detail": "",
+   "price": 81.02,
+   "atr": 3.1243,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:HONA:reject",
+   "date": "2026-12-22",
+   "symbol": "HONA",
+   "kind": "reject",
+   "reason": "choppy trend (low linearity)",
+   "detail": "",
+   "price": 169.71,
+   "atr": 6.3867,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:PANW:reject",
+   "date": "2026-12-22",
+   "symbol": "PANW",
+   "kind": "reject",
+   "reason": "extended beyond 4x ATR%",
+   "detail": "",
+   "price": 492.88,
+   "atr": 24.1667,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:CHTR:reject",
+   "date": "2026-12-22",
+   "symbol": "CHTR",
+   "kind": "reject",
+   "reason": "not above 10/20-MA",
+   "detail": "",
+   "price": 175.69,
+   "atr": 8.6368,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:BIIB:reject",
+   "date": "2026-12-22",
+   "symbol": "BIIB",
+   "kind": "reject",
+   "reason": "not above 10/20-MA",
+   "detail": "",
+   "price": 298.19,
+   "atr": 9.5495,
+   "fwd": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null
+   },
+   "mfe_atr": null,
+   "mae_atr": null,
+   "done": false
+  },
+  {
+   "id": "2026-12-22:AKAM:reject",
+   "date": "2026-12-22",
+   "symbol": "AKAM",
+   "kind": "reject",
+   "reason": "extended beyond 4x ATR%",
+   "detail": "",
+   "price": 118.58,
+   "atr": 5.2411,
+   "fwd": {
     "1": null,
     "3": null,
     "5": null,
@@ -2374,7 +2794,7 @@
   }
  ],
  "datacheck": {
-  "asof": "2026-12-21T21:25-05:00",
+  "asof": "2026-12-22T19:46-05:00",
   "sanity": {},
   "crosscheck": {
    "checked": 0,
@@ -2409,21 +2829,21 @@
   "label": "risk-on",
   "mult": 1.0,
   "reasons": [
-   "breadth 69% above 20-MA, SPY trend intact"
+   "breadth 60% above 20-MA, SPY trend intact"
   ],
-  "pct20": 68.5,
-  "pct50": 45.7,
-  "net_hl": 18.5,
+  "pct20": 59.9,
+  "pct50": 37.7,
+  "net_hl": 4.9,
   "n": 162,
   "spy": {
    "above20": true,
    "above50": false,
-   "ext": -0.55,
-   "streak": 4,
-   "close": 731.48
+   "ext": -0.71,
+   "streak": 0,
+   "close": 728.7
   },
-  "date": "2026-12-21",
-  "asof": "2026-12-21T21:25-05:00"
+  "date": "2026-12-22",
+  "asof": "2026-12-22T19:46-05:00"
  },
  "broker": {
   "orders": {},
@@ -2505,6 +2925,10 @@
    {
     "t": "2026-12-22T20:16:09",
     "msg": "reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
+   },
+   {
+    "t": "2026-12-23T00:47:17",
+    "msg": "reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
    }
   ],
   "mode": "dry-run",
@@ -2523,7 +2947,7 @@
    "mode": "dry-run",
    "note": "dry run: orders are logged, not sent, so positions are not compared"
   },
-  "asof": "2026-12-22T20:16:09",
+  "asof": "2026-12-23T00:47:17",
   "seq": 0
  },
  "returns": {
@@ -2557,5 +2981,5 @@
   "avg_mae_r": null,
   "capture_ratio": null
  },
- "updated": "2026-12-22T20:16:09Z"
+ "updated": "2026-12-23T00:47:17Z"
 }
