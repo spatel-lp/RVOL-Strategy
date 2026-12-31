@@ -116,6 +116,11 @@
    "date": "2026-12-30",
    "equity": 100000.0,
    "cash": 100000.0
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 100000.0,
+   "cash": 100000.0
   }
  ],
  "scan": {
@@ -540,16 +545,16 @@
   "mr": []
  },
  "intraday": {
-  "asof": "2026-12-30T15:35",
+  "asof": "2026-12-31T15:48",
   "checked": []
  },
  "day": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "new_trades": 0
  },
  "last_run": {
   "scan": "2026-12-28",
-  "intraday": "2026-12-30T15:35"
+  "intraday": "2026-12-31T15:48"
  },
  "events": [
   {
@@ -789,6 +794,11 @@
   },
   {
    "t": "2026-12-30T15:35-05:00",
+   "kind": "WARN",
+   "msg": "Alpaca mirror: reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
+  },
+  {
+   "t": "2026-12-31T15:48-05:00",
    "kind": "WARN",
    "msg": "Alpaca mirror: reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
   }
@@ -4245,10 +4255,6 @@
   "log": [],
   "errors": [
    {
-    "t": "2026-11-04T20:41:39",
-    "msg": "reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
-   },
-   {
     "t": "2026-11-06T20:16:44",
     "msg": "reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
    },
@@ -4323,6 +4329,10 @@
    {
     "t": "2026-12-30T20:35:43",
     "msg": "reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
+   },
+   {
+    "t": "2026-12-31T20:48:38",
+    "msg": "reconcile: BrokerError: GET /v2/account -> 401: {'message': 'unauthorized.'}"
    }
   ],
   "mode": "dry-run",
@@ -4341,7 +4351,7 @@
    "mode": "dry-run",
    "note": "dry run: orders are logged, not sent, so positions are not compared"
   },
-  "asof": "2026-12-30T20:35:43",
+  "asof": "2026-12-31T20:48:38",
   "seq": 0
  },
  "returns": {
@@ -4375,5 +4385,5 @@
   "avg_mae_r": null,
   "capture_ratio": null
  },
- "updated": "2026-12-30T20:35:43Z"
+ "updated": "2026-12-31T20:48:38Z"
 }
